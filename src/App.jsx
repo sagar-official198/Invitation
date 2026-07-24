@@ -276,13 +276,17 @@ function App() {
             <div className="grid gap-6 md:grid-cols-3">
               {galleryImages.map((src, index) => (
                 <motion.img
-                  key={src}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: index * 0.12, duration: 0.6 }}
-                  src={src}
-                  alt={`Gallery image ${index + 1}`}
-                  className="h-72 w-full rounded-[1.5rem] object-cover shadow-[0_20px_50px_rgba(0,0,0,0.14)]"
+                    key={src}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, amount: 0.1 }}
+                    transition={{
+                      delay: index * 0.12,
+                      duration: 0.6,
+                    }}
+                    src={src}
+                    alt={`Gallery image ${index + 1}`}
+                    className="h-72 w-full rounded-[1.5rem] object-cover shadow-[0_20px_50px_rgba(0,0,0,0.14)]"
                 />
               ))}
             </div>

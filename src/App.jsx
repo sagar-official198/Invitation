@@ -220,13 +220,9 @@ function App() {
               />
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 0.9 }} className="space-y-4 rounded-[2rem] border border-white/70 bg-white/70 p-8 shadow-[0_25px_70px_rgba(0,0,0,0.10)] backdrop-blur">
-              <p className="text-sm uppercase tracking-[0.35em] text-[#8E6C88]">।। जय श्री श्याम ।।</p>
+              <p className="text-sm uppercase tracking-[0.35em] text-[#8E6C88]">।। 🌸 श्री श्याम कृपा 🌸 ।।</p>
               <p className="text-lg leading-8 text-slate-600">
-                मधुर भजनों, दिव्य संकीर्तन एवं
-                <br />बाबा श्याम की कृपा से
-                <br />इस पावन संध्या में
-                <br />आप एवं आपके परिवार का
-                <br />सादर स्वागत है।
+                बाबा श्याम जी की कृपा से <br/>आयोजित इस पावन संध्या में <br/>आप एवं आपके समस्त परिवार का सादर स्वागत एवं हार्दिक आमंत्रण है। 🙏
               </p>
             </motion.div>
           </div>
